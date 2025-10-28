@@ -1,0 +1,686 @@
+/* RazorpayMockup.css - Complete Mobile-Friendly Version */
+.payment-page-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  min-height: 100vh;
+  padding: 1rem;
+  background-color: #f4f7fa;
+  font-family: "Montserrat", sans-serif;
+  box-sizing: border-box;
+}
+
+.payment-modal {
+  width: 100%;
+  max-width: 500px;
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+  animation: fadeIn 0.3s ease-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.payment-header {
+  background-color: #f8f9fa;
+  padding: 1.25rem;
+  text-align: center;
+  border-bottom: 1px solid #e9ecef;
+}
+
+.payment-header span {
+  font-size: 0.85rem;
+  color: #666;
+}
+
+.payment-header strong {
+  display: block;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #333;
+  margin-top: 4px;
+}
+
+.payment-body {
+  padding: 1.5rem;
+}
+
+.order-details-simple {
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+.order-label {
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: #555;
+  margin: 0;
+}
+
+.order-amount {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #2d3748;
+  margin: 0.25rem 0;
+}
+
+/* Mobile Payment Method Selector */
+.mobile-payment-selector {
+  display: block;
+  margin-bottom: 1.5rem;
+  position: relative;
+}
+
+.mobile-method-toggle {
+  width: 100%;
+  padding: 1rem;
+  background: #ffffff;
+  border: 1px solid #e9ecef;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: #333;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  transition: all 0.2s ease;
+}
+
+.mobile-method-toggle:hover {
+  border-color: #ccc;
+}
+
+.mobile-methods-dropdown {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  background: #ffffff;
+  border: 1px solid #e9ecef;
+  border-radius: 8px;
+  margin-top: 0.25rem;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  z-index: 10;
+  overflow: hidden;
+}
+
+.mobile-method-option {
+  width: 100%;
+  padding: 1rem;
+  background: none;
+  border: none;
+  text-align: left;
+  font-size: 0.9rem;
+  color: #555;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+  border-bottom: 1px solid #f5f5f5;
+}
+
+.mobile-method-option:last-child {
+  border-bottom: none;
+}
+
+.mobile-method-option:hover {
+  background-color: #f8f9fa;
+}
+
+.mobile-method-option.active {
+  background-color: #f1f3f5;
+  color: #313840;
+  font-weight: 500;
+}
+
+/* Payment Options */
+.payment-options-wrapper {
+  display: flex;
+  flex-direction: column;
+  border-radius: 8px;
+  border: 1px solid #e9ecef;
+  background-color: #f8f9fa;
+  min-height: 200px;
+}
+
+.payment-options-list {
+  display: none;
+}
+
+.payment-method {
+  padding: 1rem;
+  font-weight: 500;
+  font-size: 0.95rem;
+  color: #444;
+  cursor: pointer;
+  border-left: 3px solid transparent;
+  transition: all 0.2s ease;
+}
+
+.payment-method:hover {
+  background-color: #f1f3f5;
+}
+
+.payment-method.active {
+  background-color: #ffffff;
+  font-weight: 600;
+  color: #313840;
+  border-left-color: #313840;
+}
+
+.payment-options-content {
+  flex-grow: 1;
+  background-color: #ffffff;
+  padding: 1.5rem;
+}
+
+.payment-content-body {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.payment-content-body p {
+  font-size: 0.9rem;
+  color: #555;
+  margin-top: 0;
+  margin-bottom: 1.5rem;
+  text-align: center;
+  width: 100%;
+}
+
+.payment-footer {
+  background-color: #f8f9fa;
+  padding: 1rem;
+  text-align: center;
+  font-size: 0.8rem;
+  color: #666;
+  border-top: 1px solid #e9ecef;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+}
+
+/* UPI Styles */
+.upi-container {
+  width: 100%;
+  max-width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.upi-apps-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.75rem;
+  width: 100%;
+  max-width: 100%;
+}
+
+.upi-app-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem 0.5rem;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  background: #fdfdfd;
+  cursor: pointer;
+  font-weight: 500;
+  font-size: 0.75rem;
+  font-family: "Montserrat", sans-serif;
+  transition: all 0.2s ease;
+  color: #333;
+  gap: 0.5rem;
+  min-height: 70px;
+  width: 100%;
+  box-sizing: border-box;
+  text-align: center;
+  word-wrap: break-word;
+  overflow: hidden;
+}
+
+.upi-app-btn:hover {
+  background: #f7f7f7;
+  border-color: #ccc;
+  transform: translateY(-1px);
+}
+
+.upi-app-text {
+  font-size: 0.75rem;
+  font-weight: 500;
+  text-align: center;
+}
+
+/* UPI Input Section - Stacked Layout */
+.upi-input-section {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.upi-input-group {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.upi-input-label {
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: #333;
+  margin-bottom: 0.25rem;
+}
+
+.upi-input {
+  width: 100%;
+  padding: 1rem;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-family: "Montserrat", sans-serif;
+  box-sizing: border-box;
+  transition: border-color 0.2s ease;
+  background: #fff;
+}
+
+.upi-input:focus {
+  outline: none;
+  border-color: #313840;
+  box-shadow: 0 0 0 2px rgba(49, 56, 64, 0.1);
+}
+
+.upi-input::placeholder {
+  color: #999;
+  font-size: 0.9rem;
+}
+
+.upi-pay-button {
+  width: 100%;
+  margin-top: 0.5rem;
+}
+
+/* Card Styles */
+.card-details-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  width: 100%;
+}
+
+.card-details-form .form-group {
+  width: 100%;
+}
+
+.card-input {
+  width: 100%;
+  padding: 0.875rem 1rem;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-family: "Montserrat", sans-serif;
+  box-sizing: border-box;
+  transition: border-color 0.2s ease;
+}
+
+.card-input:focus {
+  outline: none;
+  border-color: #313840;
+  box-shadow: 0 0 0 2px rgba(49, 56, 64, 0.1);
+}
+
+.card-input::placeholder {
+  color: #999;
+}
+
+.card-row {
+  display: flex;
+  gap: 0.75rem;
+  width: 100%;
+}
+
+.card-row .form-group {
+  flex: 1;
+  min-width: 0;
+}
+
+/* Bank Styles */
+.bank-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin-bottom: 1.5rem;
+  width: 100%;
+}
+
+.bank-btn {
+  padding: 1rem;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  background: #fdfdfd;
+  cursor: pointer;
+  font-weight: 500;
+  font-size: 0.9rem;
+  font-family: "Montserrat", sans-serif;
+  text-align: left;
+  transition: all 0.2s ease;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.bank-btn:hover {
+  background: #f7f7f7;
+  border-color: #ccc;
+}
+
+/* Desktop Styles */
+@media (min-width: 768px) {
+  .payment-page-container {
+    padding: 2rem;
+  }
+
+  .payment-header {
+    padding: 1.5rem;
+  }
+
+  .payment-header strong {
+    font-size: 1.1rem;
+  }
+
+  .payment-body {
+    padding: 2rem;
+  }
+
+  .order-amount {
+    font-size: 2.5rem;
+  }
+
+  .mobile-payment-selector {
+    display: none;
+  }
+
+  .payment-options-wrapper {
+    flex-direction: row;
+    min-height: 300px;
+  }
+
+  .payment-options-list {
+    display: block;
+    flex: 0 0 160px;
+    border-right: 1px solid #e9ecef;
+  }
+
+  .payment-options-content {
+    flex: 1;
+    min-width: 0;
+    overflow: hidden;
+    padding: 1.5rem;
+  }
+
+  /* Desktop UPI Layout */
+  .upi-container {
+    gap: 1.5rem;
+  }
+
+  .upi-apps-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+    max-width: 100%;
+  }
+
+  .upi-app-btn {
+    min-height: 80px;
+    padding: 1rem 0.5rem;
+    font-size: 0.8rem;
+  }
+
+  /* Desktop: Keep stacked layout for UPI input section */
+  .upi-input-section {
+    flex-direction: column;
+    gap: 1rem;
+    max-width: 100%;
+  }
+
+  .upi-input-group {
+    width: 100%;
+  }
+
+  .upi-input {
+    padding: 1.125rem 1rem;
+    font-size: 1.05rem;
+  }
+
+  .upi-input-label {
+    font-size: 0.95rem;
+  }
+
+  .upi-pay-button {
+    width: 100%;
+  }
+
+  .card-row {
+    gap: 1rem;
+  }
+}
+
+/* Large Desktop */
+@media (min-width: 1024px) {
+  .payment-page-container {
+    padding: 4rem 1rem;
+  }
+  
+  .upi-apps-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+  }
+  
+  .upi-app-btn {
+    min-height: 85px;
+  }
+
+  .upi-input-section {
+    max-width: 400px;
+    margin: 0 auto;
+  }
+}
+
+/* Small Mobile Devices */
+@media (max-width: 360px) {
+  .payment-page-container {
+    padding: 0.5rem;
+  }
+
+  .payment-body {
+    padding: 1rem;
+  }
+
+  .order-amount {
+    font-size: 1.75rem;
+  }
+
+  .payment-options-content {
+    padding: 1rem;
+  }
+
+  .upi-apps-grid {
+    grid-template-columns: 1fr;
+    gap: 0.5rem;
+  }
+
+  .upi-app-btn {
+    min-height: 60px;
+    padding: 0.75rem 0.5rem;
+    font-size: 0.7rem;
+  }
+
+  .upi-input {
+    padding: 0.875rem;
+    font-size: 0.95rem;
+  }
+
+  .upi-input-label {
+    font-size: 0.85rem;
+  }
+
+  .bank-btn {
+    padding: 0.875rem;
+    font-size: 0.85rem;
+  }
+
+  .card-input {
+    padding: 0.75rem;
+    font-size: 0.95rem;
+  }
+}
+
+/* Extra Small Devices */
+@media (max-width: 320px) {
+  .payment-modal {
+    border-radius: 8px;
+  }
+
+  .payment-body {
+    padding: 0.75rem;
+  }
+
+  .payment-options-content {
+    padding: 0.75rem;
+  }
+
+  .order-amount {
+    font-size: 1.5rem;
+  }
+
+  .upi-app-btn {
+    min-height: 55px;
+    padding: 0.5rem;
+  }
+}
+
+/* Focus States for Accessibility */
+.mobile-method-toggle:focus,
+.upi-app-btn:focus,
+.bank-btn:focus,
+.card-input:focus,
+.upi-input:focus {
+  outline: 2px solid #313840;
+  outline-offset: 2px;
+}
+
+/* Loading State */
+.payment-modal.loading {
+  pointer-events: none;
+  opacity: 0.7;
+}
+
+/* Ensure no overflow anywhere */
+* {
+  box-sizing: border-box;
+}
+
+.payment-modal * {
+  max-width: 100%;
+}
+
+/* Smooth transitions for all interactive elements */
+.upi-app-btn,
+.bank-btn,
+.payment-method,
+.mobile-method-toggle,
+.card-input,
+.upi-input {
+  transition: all 0.2s ease-in-out;
+}
+
+/* Payment method active state enhancements */
+.payment-method.active {
+  box-shadow: inset 0 0 0 1px #e9ecef;
+}
+
+/* UPI app button hover enhancements */
+.upi-app-btn:active {
+  transform: translateY(0);
+  background: #f0f0f0;
+}
+
+/* Bank button hover enhancements */
+.bank-btn:active {
+  transform: translateY(0);
+  background: #f0f0f0;
+}
+
+/* Input focus enhancements */
+.card-input:focus,
+.upi-input:focus {
+  transform: translateY(-1px);
+  box-shadow: 0 2px 8px rgba(49, 56, 64, 0.15);
+}
+
+/* Payment footer security emphasis */
+.payment-footer {
+  background: linear-gradient(135deg, #f8f9fa 0%, #f1f3f5 100%);
+}
+
+/* Success state preparation */
+.payment-modal.success {
+  border: 2px solid #10b981;
+}
+
+/* Error state preparation */
+.payment-modal.error {
+  border: 2px solid #ef4444;
+}
+
+/* High contrast mode support */
+@media (prefers-contrast: high) {
+  .payment-modal {
+    border: 2px solid #000;
+  }
+  
+  .upi-app-btn,
+  .bank-btn {
+    border: 2px solid #000;
+  }
+  
+  .card-input,
+  .upi-input {
+    border: 2px solid #000;
+  }
+}
+
+/* Reduced motion support */
+@media (prefers-reduced-motion: reduce) {
+  .payment-modal {
+    animation: none;
+  }
+  
+  .upi-app-btn,
+  .bank-btn,
+  .payment-method,
+  .mobile-method-toggle,
+  .card-input,
+  .upi-input {
+    transition: none;
+  }
+  
+  .upi-app-btn:hover,
+  .bank-btn:hover {
+    transform: none;
+  }
+}
